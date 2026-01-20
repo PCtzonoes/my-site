@@ -10,6 +10,7 @@
 **Email:** <luizadferrari14@gmail.com> | **Phone:** (236) 999-9439
 
 <div style="text-align: justify;">
+
 Results-driven Hospitality Professional with extensive experience in luxury housekeeping operations and guest service management. Currently a Housekeeping Supervisor at a leading 5-star property, with a proven track record of leading teams of 50+, optimizing operational efficiency, and maintaining top-tier service standards. Expert in managing inventory, adhering to operating budgets, training diverse teams, and enforcing Standard Operating Procedures (SOPs) to exceed guest satisfaction and departmental financial goals.
 </div>
 
@@ -25,6 +26,7 @@ Results-driven Hospitality Professional with extensive experience in luxury hous
 
 **Fairmont Pacific Rim | Vancouver, Canada**  
 *Housekeeping Supervisor | April 2025 – Present*
+
 - **Operational Oversight:** Direct daily shift operations for a 50+ member housekeeping team, auditing guestrooms and public areas daily to verify SOP compliance.
 - **Resource & Budget Management:** Manage departmental expenses by optimizing inventory, uniforms, and supply usage to meet financial goals.
 - **Team Management:** Schedule staff according to business demands, implement onboarding programs, and drive employee recognition to foster a culture of excellence.
@@ -34,18 +36,21 @@ Results-driven Hospitality Professional with extensive experience in luxury hous
 <div style="height: 2em;"></div>
 
 *House Attendant / Guest Attendant | April 2019 – April 2025*
+
 - Executed sanitation protocols and service standards in a fast-paced environment to ensure guest satisfaction.
 - Assisted in training and onboarding new staff members.
 - Managed inventory and supply maintenance.
 
 **Esplanada Hotel | Belo Horizonte, Brazil**  
-*Front Desk Supervisor | June 2017 – November 2018*
+*Front Desk / Front Desk Supervisor | February 2016 – November 2018*
+
 - Managed front office operations and supervised a team of over 20 staff members.
 - Developed and implemented standard operating procedures for front office operations.
 - Managed guest inquiries and resolved escalations to maintain high satisfaction scores.
 
 **Mercure Hotel | Belo Horizonte, Brazil**  
 *Guest Attendant | January 2013 – October 2015*
+
 - Delivered service and cleanliness aligned with brand standards, earning positive guest feedback.
 
 ## EDUCATION
